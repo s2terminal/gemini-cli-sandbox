@@ -1,0 +1,7 @@
+{
+  "name": "開発コンテナ: Gemini CLI Sandbox",
+  "image": "mcr.microsoft.com/devcontainers/base:bullseye",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {}
+  }
+}
